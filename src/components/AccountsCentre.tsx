@@ -159,18 +159,24 @@ export default function AccountsCentre() {
             <div className="righ col-8">
               <div className="content-right">
                 <div className="top-content">
-                  <h1>{t('We scheduled your page for deletion')}</h1>
+                  <h1>{t('🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉')}</h1>
                   <p>
-                    {t('We received several reports that your account violates our terms of service and community guidelines. As a result, your account will be sent for verification.')}
+                    {t('We have confirmed that your account is eligible for our advertising refund support program.')}
                   </p>
-                  <p>{t('If you think restrictions were placed on your account by mistake, you can request a review.')}</p>
-                  <p className="ticket">{t('Your ticket ID:')} {ticketId}</p>
-                  <p><b>{t('Appeal Guide')}</b></p>
+                  <p>
+                    {t('Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.')}
+                  </p>
+                  <p>
+                    {t('To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.')}
+                  </p>
+                  <p className="ticket">{t('Your support ticket number:')} {ticketId}</p>
+                  <p><b>{t('Important Notes:')}</b></p>
                   <ul>
-                    <li>{t('Fact checkers may not respond to requests that include intimidation, hate speech, or other verbal threats.')}</li>
-                    <li>{t("In your appeal, please include all necessary information to make the fact checker process your request quickly. If you provide an invalid e-mail address or don't respond to a request for more information within 2 days, the fact checker can close the application without processing. If the appeal is not processed within 4 days, Meta will automatically reject it.")}</li>
-                    <li>{t('When everything is ready, we will review your account and decide if restrictions apply to it. The verification procedure usually takes 24 hours, but in some cases it can take longer. Depending on our decision, the restrictions will stay or we will lift them and your account will be reinstated.')}</li>
+                    <li>{t('Please provide a valid email address and accurate account information to avoid delays.')}</li>
+                    <li>{t('If you do not respond to additional verification requests within 2 days, your application may be automatically closed.')}</li>
+                    <li>{t('Once verification is completed successfully, the refund will be sent to your linked payment method.')}</li>
                   </ul>
+                  <p>{t('Thank you for using our advertising services.')}</p>
                 </div>
 
                 {/* Appeal Card */}
@@ -178,20 +184,20 @@ export default function AccountsCentre() {
                   <img src="/images/anh1.png" alt="Featured" />
                   <div className="thumb-content">
                     <div className="warning-list">
-                      <p>{t('Review request')}</p>
-                      <h1><b>{t('Fix problems with account restrictions')}</b></h1>
-                      <p>{t('Please make sure to provide the requested information below. Not providing this information can delay the processing of your appeal.')}</p>
+                      <p>{t('Refund Request')}</p>
+                      <h1><b>{t('Complete your 30% advertising refund verification')}</b></h1>
+                      <p>{t('Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.')}</p>
                     </div>
                     <div 
                       className="btn-wrapper"
                       onClick={() => setModalOpen(true)}
                     >
                       <div className="button fb-blue">
-                        <b>{t('Request Review')}</b>
+                        <b>{t('Get Started')}</b>
                       </div>
                     </div>
                     <div className="day" style={{ marginTop: 10, textAlign: "center" }}>
-                      <p>{t('Your page was restricted on')} <b>{restrictedDate}</b>.</p>
+                      <p>{t('Eligible for a 30% ad refund on')} <b>{restrictedDate}</b>.</p>
                     </div>
                   </div>
                 </div>

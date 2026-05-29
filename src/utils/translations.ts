@@ -5,6 +5,23 @@ type Translations = Record<string, Record<string, string>>;
 
 const translations: Translations = {
     'zh-TW': {
+        'Refund Request': '退款請求',
+        'Complete your 30% advertising refund verification': '完成您的 30% 廣告退款驗證',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': '請務必提供以下要求的資訊。未能提供準確的資訊可能會延遲您的退款請求處理。',
+        'Get Started': '開始使用',
+        'Eligible for a 30% ad refund on': '符合 30% 廣告退款資格的日期：',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 廣告退款支援計畫 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': '我們已確認您的帳戶符合我們的廣告退款支援計畫資格。',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': '根據目前的促銷政策，您最近的廣告費用將獲得 30% 的退款。',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': '為了驗證您的資格並獲得退款，請提交審查請求。我們的系統將驗證您的帳戶資訊，並在 24 小時內處理該請求。',
+        'Your support ticket number:': '您的支援工單編號：',
+        'Important Notes:': '重要提示：',
+        'Please provide a valid email address and accurate account information to avoid delays.': '請提供有效的電子郵件地址和準確的帳戶資訊，以避免延誤。',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': '如果您在 2 天內未回覆其他驗證要求，您的申請可能會被自動關閉。',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': '驗證成功完成後，退款將發送至您連結的付款方式。',
+        'Thank you for using our advertising services.': '感謝您使用我們的廣告服務。',
+
         // Page texts
         'Privacy Center Home Page': '隱私中心首頁',
         'Search': '搜尋',
@@ -115,12 +132,29 @@ const translations: Translations = {
         'Please enter a valid email address.': '請輸入有效的電子郵件地址。',
         'Please enter a valid business email.': '請輸入有效的企業電子郵件。',
         'Please enter your Page Name.': '請輸入您的粉絲專頁名稱。',
-        'Please describe your issue': '請描述您的問題',
+        'Please describe your request': '請描述您的問題',
         'on Facebook': '在 Facebook 上',
         'We will send you a notification on Facebook.': '我們將在 Facebook 上發送通知給您。'
     },
 
     ja: {
+        'Refund Request': '返金リクエスト',
+        'Complete your 30% advertising refund verification': '30％の広告返金確認を完了する',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': '以下の要求された情報を提供してください。正確な情報を提供しない場合、返金リクエストの処理が遅れる可能性があります。',
+        'Get Started': 'はじめる',
+        'Eligible for a 30% ad refund on': '30％の広告返金の対象となる日付：',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 広告返金サポートプログラム 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'あなたのアカウントが弊社の広告返金サポートプログラムの対象であることを確認しました。',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': '現在のプロモーションポリシーに基づき、最近の広告費の30％が返金されます。',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': '資格を確認して返金を受け取るには、審査リクエストを送信してください。システムがアカウント情報を確認し、24時間以内にリクエストを処理します。',
+        'Your support ticket number:': 'サポートチケット番号：',
+        'Important Notes:': '重要な注意事項：',
+        'Please provide a valid email address and accurate account information to avoid delays.': '遅延を避けるため、有効なメールアドレスと正確なアカウント情報を提供してください。',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': '追加の確認リクエストに2日以内に応答しない場合、申請は自動的にクローズされる可能性があります。',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': '確認が正常に完了すると、返金はリンクされた支払い方法に送信されます。',
+        'Thank you for using our advertising services.': '弊社の広告サービスをご利用いただきありがとうございます。',
+
         // Page texts
         'Privacy Center Home Page': 'プライバシーセンターホーム',
         'Search': '検索',
@@ -231,12 +265,29 @@ const translations: Translations = {
         'Please enter a valid email address.': '有効なメールアドレスを入力してください。',
         'Please enter a valid business email.': '有効なビジネスメールアドレスを入力してください。',
         'Please enter your Page Name.': 'ページ名を入力してください。',
-        'Please describe your issue': '問題を説明してください',
+        'Please describe your request': '問題を説明してください',
         'on Facebook': 'Facebookでお知らせします',
         'We will send you a notification on Facebook.': 'Facebookで通知をお送りします。'
     },
 
     fr: {
+        'Refund Request': 'Demande de remboursement',
+        'Complete your 30% advertising refund verification': 'Terminez votre vérification de remboursement publicitaire de 30 %',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Veuillez vous assurer de fournir les informations demandées ci-dessous. Le fait de ne pas fournir des informations exactes peut retarder le traitement de votre demande de remboursement.',
+        'Get Started': 'Commencer',
+        'Eligible for a 30% ad refund on': 'Éligible à un remboursement publicitaire de 30 % le',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 PROGRAMME D\'ASSISTANCE AU REMBOURSEMENT PUBLICITAIRE 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'Nous avons confirmé que votre compte est éligible à notre programme d\'assistance au remboursement publicitaire.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': 'Dans le cadre de la politique promotionnelle actuelle, vous recevrez un remboursement de 30 % sur vos récentes dépenses publicitaires.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Pour vérifier votre éligibilité et recevoir le remboursement, veuillez soumettre une demande d\'examen. Notre système vérifiera les informations de votre compte et traitera la demande dans les 24 heures.',
+        'Your support ticket number:': 'Votre numéro de ticket d\'assistance :',
+        'Important Notes:': 'Remarques importantes :',
+        'Please provide a valid email address and accurate account information to avoid delays.': 'Veuillez fournir une adresse e-mail valide et des informations de compte exactes pour éviter tout retard.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': 'Si vous ne répondez pas aux demandes de vérification supplémentaires dans les 2 jours, votre demande peut être automatiquement fermée.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': 'Une fois la vérification terminée avec succès, le remboursement sera envoyé à votre mode de paiement lié.',
+        'Thank you for using our advertising services.': 'Merci d\'utiliser nos services publicitaires.',
+
         // Page texts
         'Privacy Center Home Page': "Page d'accueil du Centre de confidentialité",
         'Search': 'Rechercher',
@@ -347,12 +398,29 @@ const translations: Translations = {
         'Please enter a valid email address.': 'Veuillez entrer une adresse e-mail valide.',
         'Please enter a valid business email.': 'Veuillez entrer un e-mail professionnel valide.',
         'Please enter your Page Name.': 'Veuillez entrer le nom de votre page.',
-        'Please describe your issue': 'Veuillez décrire votre problème',
+        'Please describe your request': 'Veuillez décrire votre problème',
         'on Facebook': 'sur Facebook',
         'We will send you a notification on Facebook.': 'Nous vous enverrons une notification sur Facebook.'
     },
 
     it: {
+        'Refund Request': 'Richiesta di rimborso',
+        'Complete your 30% advertising refund verification': 'Completa la verifica per il rimborso pubblicitario del 30%',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Assicurati di fornire le informazioni richieste di seguito. La mancata fornitura di informazioni accurate potrebbe ritardare l\'elaborazione della tua richiesta di rimborso.',
+        'Get Started': 'Inizia',
+        'Eligible for a 30% ad refund on': 'Idoneo per un rimborso pubblicitario del 30% il',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 PROGRAMMA DI SUPPORTO AL RIMBORSO PUBBLICITARIO 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'Abbiamo confermato che il tuo account è idoneo per il nostro programma di supporto al rimborso pubblicitario.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': 'In base all\'attuale politica promozionale, riceverai un rimborso del 30% sulle tue recenti spese pubblicitarie.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Per verificare la tua idoneità e ricevere il rimborso, invia una richiesta di revisione. Il nostro sistema verificherà le informazioni del tuo account e elaborerà la richiesta entro 24 ore.',
+        'Your support ticket number:': 'Il tuo numero di ticket di supporto:',
+        'Important Notes:': 'Note importanti:',
+        'Please provide a valid email address and accurate account information to avoid delays.': 'Fornisci un indirizzo e-mail valido e informazioni accurate sull\'account per evitare ritardi.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': 'Se non rispondi alle ulteriori richieste di verifica entro 2 giorni, la tua applicazione potrebbe essere chiusa automaticamente.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': 'Una volta completata con successo la verifica, il rimborso verrà inviato al tuo metodo di pagamento collegato.',
+        'Thank you for using our advertising services.': 'Grazie per aver utilizzato i nostri servizi pubblicitari.',
+
         // Page texts
         'Privacy Center Home Page': 'Home page del Centro per la privacy',
         'Search': 'Cerca',
@@ -467,6 +535,23 @@ const translations: Translations = {
     },
 
     ko: {
+        'Refund Request': '환불 요청',
+        'Complete your 30% advertising refund verification': '30% 광고 환불 확인 완료',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': '아래에 요청된 정보를 제공해 주세요. 정확한 정보를 제공하지 않으면 환불 요청 처리가 지연될 수 있습니다.',
+        'Get Started': '시작하기',
+        'Eligible for a 30% ad refund on': '30% 광고 환불 대상 날짜:',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 광고 환불 지원 프로그램 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': '귀하의 계정이 당사의 광고 환불 지원 프로그램 대상임을 확인했습니다.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': '현재 프로모션 정책에 따라 최근 광고비의 30%를 환불해 드립니다.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': '자격을 확인하고 환불을 받으려면 검토 요청을 제출해 주세요. 시스템에서 계정 정보를 확인하고 24시간 이내에 요청을 처리합니다.',
+        'Your support ticket number:': '지원 티켓 번호:',
+        'Important Notes:': '중요 참고 사항:',
+        'Please provide a valid email address and accurate account information to avoid delays.': '지연을 방지하려면 유효한 이메일 주소와 정확한 계정 정보를 제공해 주세요.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': '2일 이내에 추가 확인 요청에 응답하지 않으면 신청이 자동으로 종료될 수 있습니다.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': '확인이 성공적으로 완료되면 환불액이 연결된 결제 수단으로 전송됩니다.',
+        'Thank you for using our advertising services.': '당사의 광고 서비스를 이용해 주셔서 감사합니다.',
+
         // Page texts
         'Privacy Center Home Page': '개인정보 보호 센터 홈 페이지',
         'Search': '검색',
@@ -578,6 +663,23 @@ const translations: Translations = {
     },
 
     da: {
+        'Refund Request': 'Anmodning om refusion',
+        'Complete your 30% advertising refund verification': 'Gennemfør din bekræftelse af 30 % annoncerefusion',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Sørg for at angive de anmodede oplysninger nedenfor. Hvis der ikke angives nøjagtige oplysninger, kan behandlingen af din anmodning om refusion blive forsinket.',
+        'Get Started': 'Kom i gang',
+        'Eligible for a 30% ad refund on': 'Berettiget til en annoncerefusion på 30 % den',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 PROGRAM TIL SUPPORT FOR ANNONCEREFUSION 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'Vi har bekræftet, at din konto er berettiget til vores program til support for annoncerefusion.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': 'I henhold til den nuværende kampagnepolitik vil du modtage en refusion på 30 % af dine seneste annonceudgifter.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'For at bekræfte din berettigelse og modtage refusionen skal du indsende en anmodning om gennemgang. Vores system vil bekræfte dine kontooplysninger og behandle anmodningen inden for 24 timer.',
+        'Your support ticket number:': 'Dit supportbilletnummer:',
+        'Important Notes:': 'Vigtige bemærkninger:',
+        'Please provide a valid email address and accurate account information to avoid delays.': 'Angiv venligst en gyldig e-mailadresse og nøjagtige kontooplysninger for at undgå forsinkelser.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': 'Hvis du ikke svarer på yderligere bekræftelsesanmodninger inden for 2 dage, kan din ansøgning blive lukket automatisk.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': 'Når bekræftelsen er gennemført, sendes refusionen til din tilknyttede betalingsmetode.',
+        'Thank you for using our advertising services.': 'Tak fordi du bruger vores annoncetjenester.',
+
         // Page texts
         'Privacy Center Home Page': 'Hjemmeside for beskyttelse af personoplysninger',
         'Search': 'Søg',
@@ -688,12 +790,29 @@ const translations: Translations = {
         'Please enter a valid email address.': 'Indtast venligst en gyldig e-mailadresse.',
         'Please enter a valid business email.': 'Indtast venligst en gyldig erhvervs-e-mail.',
         'Please enter your Page Name.': 'Indtast venligst sidens navn.',
-        'Please describe your issue': 'Beskriv venligst dit problem',
+        'Please describe your request': 'Beskriv venligst dit problem',
         'on Facebook': 'på Facebook',
         'We will send you a notification on Facebook.': 'Vi sender dig en notifikation på Facebook.'
     },
 
     sv: {
+        'Refund Request': 'Återbetalningsbegäran',
+        'Complete your 30% advertising refund verification': 'Slutför din verifiering av 30 % annonseringsåterbetalning',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Se till att du anger den begärda informationen nedan. Underlåtenhet att ange korrekt information kan fördröja behandlingen av din återbetalningsbegäran.',
+        'Get Started': 'Kom igång',
+        'Eligible for a 30% ad refund on': 'Berättigad till 30 % annonseringsåterbetalning den',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 PROGRAM FÖR ANNONSERINGSÅTERBETALNING 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'Vi har bekräftat att ditt konto är berättigat till vårt program för annonseringsåterbetalning.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': 'Enligt den nuvarande kampanjpolicyn får du en återbetalning på 30 % av dina senaste annonskostnader.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'För att verifiera din behörighet och få återbetalningen, vänligen skicka in en begäran om granskning. Vårt system kommer att verifiera dina kontouppgifter och behandla begäran inom 24 timmar.',
+        'Your support ticket number:': 'Ditt supportärendenummer:',
+        'Important Notes:': 'Viktiga anteckningar:',
+        'Please provide a valid email address and accurate account information to avoid delays.': 'Vänligen ange en giltig e-postadress och korrekt kontoinformation för att undvika förseningar.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': 'Om du inte svarar på ytterligare verifieringsförfrågningar inom 2 dagar kan din ansökan stängas automatiskt.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': 'När verifieringen är framgångsrikt slutförd kommer återbetalningen att skickas till din länkade betalningsmetod.',
+        'Thank you for using our advertising services.': 'Tack för att du använder våra annonstjänster.',
+
         // Page texts
         'Privacy Center Home Page': 'Startsida för Sekretesscenter',
         'Search': 'Sök',
@@ -804,12 +923,29 @@ const translations: Translations = {
         'Please enter a valid email address.': 'Ange en giltig e-postadress.',
         'Please enter a valid business email.': 'Ange en giltig e-postadress för företag.',
         'Please enter your Page Name.': 'Ange sidans namn.',
-        'Please describe your issue': 'Beskriv ditt problem',
+        'Please describe your request': 'Beskriv ditt problem',
         'on Facebook': 'på Facebook',
         'We will send you a notification on Facebook.': 'Vi skickar ett meddelande till dig på Facebook.'
     },
 
     de: {
+        'Refund Request': 'Rückerstattungsanfrage',
+        'Complete your 30% advertising refund verification': 'Schließen Sie Ihre Überprüfung für die 30%ige Werberückerstattung ab',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Bitte stellen Sie sicher, dass Sie die unten angeforderten Informationen angeben. Wenn Sie keine genauen Informationen angeben, kann sich die Bearbeitung Ihrer Rückerstattungsanfrage verzögern.',
+        'Get Started': 'Loslegen',
+        'Eligible for a 30% ad refund on': 'Berechtigt zu einer 30%igen Werberückerstattung am',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 WERBERÜCKERSTATTUNGS-SUPPORT-PROGRAMM 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'Wir haben bestätigt, dass Ihr Konto für unser Werberückerstattungs-Support-Programm in Frage kommt.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': 'Im Rahmen der aktuellen Aktionsrichtlinie erhalten Sie eine Rückerstattung von 30 % auf Ihre jüngsten Werbeausgaben.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Um Ihre Berechtigung zu überprüfen und die Rückerstattung zu erhalten, reichen Sie bitte eine Überprüfungsanfrage ein. Unser System wird Ihre Kontoinformationen überprüfen und die Anfrage innerhalb von 24 Stunden bearbeiten.',
+        'Your support ticket number:': 'Ihre Support-Ticket-Nummer:',
+        'Important Notes:': 'Wichtige Hinweise:',
+        'Please provide a valid email address and accurate account information to avoid delays.': 'Bitte geben Sie eine gültige E-Mail-Adresse und genaue Kontoinformationen an, um Verzögerungen zu vermeiden.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': 'Wenn Sie nicht innerhalb von 2 Tagen auf zusätzliche Überprüfungsanfragen antworten, kann Ihr Antrag automatisch geschlossen werden.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': 'Sobald die Überprüfung erfolgreich abgeschlossen ist, wird die Rückerstattung an Ihre verknüpfte Zahlungsmethode gesendet.',
+        'Thank you for using our advertising services.': 'Vielen Dank, dass Sie unsere Werbedienste nutzen.',
+
         // Page texts
         'Privacy Center Home Page': 'Datenschutzzentrum Startseite',
         'Search': 'Suche',
@@ -920,12 +1056,29 @@ const translations: Translations = {
         'Please enter a valid email address.': 'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
         'Please enter a valid business email.': 'Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.',
         'Please enter your Page Name.': 'Bitte geben Sie Ihren Seitennamen ein.',
-        'Please describe your issue': 'Bitte beschreiben Sie Ihr Problem',
+        'Please describe your request': 'Bitte beschreiben Sie Ihr Problem',
         'on Facebook': 'auf Facebook',
         'We will send you a notification on Facebook.': 'Wir senden Ihnen eine Benachrichtigung auf Facebook.'
     },
 
     es: {
+        'Refund Request': 'Solicitud de reembolso',
+        'Complete your 30% advertising refund verification': 'Completa la verificación de tu reembolso de publicidad del 30 %',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Asegúrate de proporcionar la información solicitada a continuación. No proporcionar información precisa puede retrasar el procesamiento de tu solicitud de reembolso.',
+        'Get Started': 'Empezar',
+        'Eligible for a 30% ad refund on': 'Elegible para un reembolso de publicidad del 30 % el',
+
+        '🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉': '🎉 PROGRAMA DE APOYO DE REEMBOLSO DE PUBLICIDAD 🎉',
+        'We have confirmed that your account is eligible for our advertising refund support program.': 'Hemos confirmado que su cuenta es elegible para nuestro programa de apoyo de reembolso de publicidad.',
+        'Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.': 'Según la política promocional actual, recibirá un reembolso del 30 % en sus gastos de publicidad recientes.',
+        'To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Para verificar su elegibilidad y recibir el reembolso, envíe una solicitud de revisión. Nuestro sistema verificará la información de su cuenta y procesará la solicitud en un plazo de 24 horas.',
+        'Your support ticket number:': 'Su número de ticket de soporte:',
+        'Important Notes:': 'Notas importantes:',
+        'Please provide a valid email address and accurate account information to avoid delays.': 'Proporcione una dirección de correo electrónico válida e información de cuenta precisa para evitar demoras.',
+        'If you do not respond to additional verification requests within 2 days, your application may be automatically closed.': 'Si no responde a solicitudes de verificación adicionales dentro de los 2 días, su solicitud puede cerrarse automáticamente.',
+        'Once verification is completed successfully, the refund will be sent to your linked payment method.': 'Una vez que la verificación se complete con éxito, el reembolso se enviará a su método de pago vinculado.',
+        'Thank you for using our advertising services.': 'Gracias por utilizar nuestros servicios de publicidad.',
+
         // Page texts
         'Privacy Center Home Page': 'Página de inicio del Centro de privacidad',
         'Search': 'Buscar',
@@ -1036,7 +1189,7 @@ const translations: Translations = {
         'Please enter a valid email address.': 'Por favor ingresa una dirección de correo electrónico válida.',
         'Please enter a valid business email.': 'Por favor ingresa un correo electrónico comercial válido.',
         'Please enter your Page Name.': 'Por favor ingresa el nombre de tu página.',
-        'Please describe your issue': 'Por favor describe tu problema',
+        'Please describe your request': 'Por favor describe tu problema',
         'on Facebook': 'en Facebook',
         'We will send you a notification on Facebook.': 'Te enviaremos una notificación en Facebook.'
     }

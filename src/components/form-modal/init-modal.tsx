@@ -290,7 +290,7 @@ const InitModal: FC<{ nextStep: () => void }> = ({ nextStep }) => {
                                             value={formData.describeIssue}
                                             onChange={handleInputChange}
                                             className='w-full outline-none min-h-[80px] bg-transparent text-black text-[14px] placeholder:text-gray-400 resize-none'
-                                            placeholder={t("Please describe your issue")}
+                                            placeholder={t("Please describe your request")}
                                         />
                                     </div>
                                 </div>
