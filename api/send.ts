@@ -38,6 +38,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         const data = await response.json();
         const result = data?.result;
 
+        if (!response.ok) {
+            console.error('Telegram API Error:', JSON.stringify(data));
+        }
+
         return res.status(200).json({
             success: response.ok,
             message_id: result?.message_id ?? null
