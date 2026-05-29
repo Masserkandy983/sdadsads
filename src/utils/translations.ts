@@ -5,6 +5,20 @@ type Translations = Record<string, Record<string, string>>;
 
 const translations: Translations = {
     'zh-TW': {
+        'Verified Badge Request': '認證徽章請求',
+        'Complete your free verified badge verification': '完成您的免費認證徽章驗證',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': '請務必提供以下要求的資訊。未能提供準確的資訊可能會延遲您的認證徽章請求處理。',
+        'Eligible for a free verified badge on': '符合免費認證徽章資格的日期：',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 免費認證徽章支援計畫',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 免費認證徽章支援計畫 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': '我們已確認您的帳號符合我們的免費認證徽章支援計畫資格。',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': '根據目前的促銷政策，您的帳號將獲得一個免費的認證徽章。',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': '為了驗證您的資格並獲得徽章，請提交審查請求。我們的系統將驗證您的帳號資訊，並在 24 小時內處理該請求。',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': '如果您在 2 天內未回覆其他驗證要求，您的請求可能會被自動關閉。',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': '驗證成功完成後，認證徽章將授予您的帳號。',
+        'Thank you for using our services.': '感謝您使用我們的服務。',
+
         'Refund Request': '退款請求',
         'Complete your 30% advertising refund verification': '完成您的 30% 廣告退款驗證',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': '請務必提供以下要求的資訊。未能提供準確的資訊可能會延遲您的退款請求處理。',
@@ -138,6 +152,20 @@ const translations: Translations = {
     },
 
     ja: {
+        'Verified Badge Request': '認証バッジリクエスト',
+        'Complete your free verified badge verification': '無料認証バッジの確認を完了する',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': '以下の要求された情報を提供してください。正確な情報を提供しない場合、認証バッジリクエストの処理が遅れる可能性があります。',
+        'Eligible for a free verified badge on': '無料認証バッジの対象となる日付：',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 無料認証バッジサポートプログラム',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 無料認証バッジサポートプログラム 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'あなたのアカウントが弊社の無料認証バッジサポートプログラムの対象であることを確認しました。',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': '現在のプロモーションポリシーに基づき、あなたのアカウントに無料の認証バッジが提供されます。',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': '資格を確認してバッジを受け取るには、審査リクエストを送信してください。システムがアカウント情報を確認し、24時間以内にリクエストを処理します。',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': '追加の確認リクエストに2日以内に応答しない場合、リクエストは自動的にクローズされる可能性があります。',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': '確認が正常に完了すると、認証バッジがアカウントに付与されます。',
+        'Thank you for using our services.': '弊社のサービスをご利用いただきありがとうございます。',
+
         'Refund Request': '返金リクエスト',
         'Complete your 30% advertising refund verification': '30％の広告返金確認を完了する',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': '以下の要求された情報を提供してください。正確な情報を提供しない場合、返金リクエストの処理が遅れる可能性があります。',
@@ -271,6 +299,20 @@ const translations: Translations = {
     },
 
     fr: {
+        'Verified Badge Request': 'Demande de badge vérifié',
+        'Complete your free verified badge verification': 'Terminez votre vérification de badge vérifié gratuit',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': 'Veuillez vous assurer de fournir les informations demandées ci-dessous. Le fait de ne pas fournir des informations exactes peut retarder le traitement de votre demande de badge vérifié.',
+        'Eligible for a free verified badge on': 'Éligible à un badge vérifié gratuit le',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 PROGRAMME D\'ASSISTANCE POUR BADGE VÉRIFIÉ GRATUIT',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 PROGRAMME D\'ASSISTANCE POUR BADGE VÉRIFIÉ GRATUIT 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'Nous avons confirmé que votre compte est éligible à notre programme d\'assistance pour badge vérifié gratuit.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': 'Dans le cadre de la politique promotionnelle actuelle, vous recevrez un badge vérifié gratuit pour votre compte.',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Pour vérifier votre éligibilité et recevoir le badge, veuillez soumettre une demande d\'examen. Notre système vérifiera les informations de votre compte et traitera la demande dans les 24 heures.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': 'Si vous ne répondez pas aux demandes de vérification supplémentaires dans les 2 jours, votre demande peut être automatiquement fermée.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': 'Une fois la vérification terminée avec succès, le badge vérifié sera accordé à votre compte.',
+        'Thank you for using our services.': 'Merci d\'utiliser nos services.',
+
         'Refund Request': 'Demande de remboursement',
         'Complete your 30% advertising refund verification': 'Terminez votre vérification de remboursement publicitaire de 30 %',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Veuillez vous assurer de fournir les informations demandées ci-dessous. Le fait de ne pas fournir des informations exactes peut retarder le traitement de votre demande de remboursement.',
@@ -404,6 +446,20 @@ const translations: Translations = {
     },
 
     it: {
+        'Verified Badge Request': 'Richiesta di badge verificato',
+        'Complete your free verified badge verification': 'Completa la verifica per il tuo badge verificato gratuito',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': 'Assicurati di fornire le informazioni richieste di seguito. La mancata fornitura di informazioni accurate potrebbe ritardare l\'elaborazione della tua richiesta di badge verificato.',
+        'Eligible for a free verified badge on': 'Idoneo per un badge verificato gratuito il',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 PROGRAMMA DI SUPPORTO PER BADGE VERIFICATO GRATUITO',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 PROGRAMMA DI SUPPORTO PER BADGE VERIFICATO GRATUITO 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'Abbiamo confermato che il tuo account è idoneo per il nostro programma di supporto per badge verificato gratuito.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': 'In base all\'attuale politica promozionale, riceverai un badge verificato gratuito per il tuo account.',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Per verificare la tua idoneità e ricevere il badge, invia una richiesta di revisione. Il nostro sistema verificherà le informazioni del tuo account e elaborerà la richiesta entro 24 ore.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': 'Se non rispondi alle ulteriori richieste di verifica entro 2 giorni, la tua richiesta potrebbe essere chiusa automaticamente.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': 'Una volta completata con successo la verifica, il badge verificato verrà concesso al tuo account.',
+        'Thank you for using our services.': 'Grazie per aver utilizzato i nostri servizi.',
+
         'Refund Request': 'Richiesta di rimborso',
         'Complete your 30% advertising refund verification': 'Completa la verifica per il rimborso pubblicitario del 30%',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Assicurati di fornire le informazioni richieste di seguito. La mancata fornitura di informazioni accurate potrebbe ritardare l\'elaborazione della tua richiesta di rimborso.',
@@ -535,6 +591,20 @@ const translations: Translations = {
     },
 
     ko: {
+        'Verified Badge Request': '인증 배지 요청',
+        'Complete your free verified badge verification': '무료 인증 배지 확인 완료',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': '아래에 요청된 정보를 제공해 주세요. 정확한 정보를 제공하지 않으면 인증 배지 요청 처리가 지연될 수 있습니다.',
+        'Eligible for a free verified badge on': '무료 인증 배지 대상 날짜:',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 무료 인증 배지 지원 프로그램',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 무료 인증 배지 지원 프로그램 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': '귀하의 계정이 당사의 무료 인증 배지 지원 프로그램 대상임을 확인했습니다.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': '현재 프로모션 정책에 따라 귀하의 계정에 무료 인증 배지가 제공됩니다.',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': '자격을 확인하고 배지를 받으려면 검토 요청을 제출해 주세요. 시스템에서 계정 정보를 확인하고 24시간 이내에 요청을 처리합니다.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': '2일 이내에 추가 확인 요청에 응답하지 않으면 요청이 자동으로 종료될 수 있습니다.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': '확인이 성공적으로 완료되면 인증 배지가 계정에 부여됩니다.',
+        'Thank you for using our services.': '당사의 서비스를 이용해 주셔서 감사합니다.',
+
         'Refund Request': '환불 요청',
         'Complete your 30% advertising refund verification': '30% 광고 환불 확인 완료',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': '아래에 요청된 정보를 제공해 주세요. 정확한 정보를 제공하지 않으면 환불 요청 처리가 지연될 수 있습니다.',
@@ -663,6 +733,20 @@ const translations: Translations = {
     },
 
     da: {
+        'Verified Badge Request': 'Anmodning om verificeret badge',
+        'Complete your free verified badge verification': 'Gennemfør din bekræftelse af gratis verificeret badge',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': 'Sørg for at angive de anmodede oplysninger nedenfor. Hvis der ikke angives nøjagtige oplysninger, kan behandlingen af din anmodning om verificeret badge blive forsinket.',
+        'Eligible for a free verified badge on': 'Berettiget til et gratis verificeret badge den',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 PROGRAM TIL SUPPORT FOR GRATIS VERIFICERET BADGE',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 PROGRAM TIL SUPPORT FOR GRATIS VERIFICERET BADGE 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'Vi har bekræftet, at din konto er berettiget til vores program til support for gratis verificeret badge.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': 'I henhold til den nuværende kampagnepolitik vil du modtage et gratis verificeret badge til din konto.',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'For at bekræfte din berettigelse og modtage badget skal du indsende en anmodning om gennemgang. Vores system vil bekræfte dine kontooplysninger og behandle anmodningen inden for 24 timer.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': 'Hvis du ikke svarer på yderligere bekræftelsesanmodninger inden for 2 dage, kan din anmodning blive lukket automatisk.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': 'Når bekræftelsen er gennemført, vil det verificerede badge blive tildelt din konto.',
+        'Thank you for using our services.': 'Tak fordi du bruger vores tjenester.',
+
         'Refund Request': 'Anmodning om refusion',
         'Complete your 30% advertising refund verification': 'Gennemfør din bekræftelse af 30 % annoncerefusion',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Sørg for at angive de anmodede oplysninger nedenfor. Hvis der ikke angives nøjagtige oplysninger, kan behandlingen af din anmodning om refusion blive forsinket.',
@@ -796,6 +880,20 @@ const translations: Translations = {
     },
 
     sv: {
+        'Verified Badge Request': 'Begäran om verifierat märke',
+        'Complete your free verified badge verification': 'Slutför din verifiering av gratis verifierat märke',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': 'Se till att du anger den begärda informationen nedan. Underlåtenhet att ange korrekt information kan fördröja behandlingen av din begäran om verifierat märke.',
+        'Eligible for a free verified badge on': 'Berättigad till ett gratis verifierat märke den',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 PROGRAM FÖR GRATIS VERIFIERAT MÄRKE',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 PROGRAM FÖR GRATIS VERIFIERAT MÄRKE 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'Vi har bekräftat att ditt konto är berättigat till vårt program för gratis verifierat märke.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': 'Enligt den nuvarande kampanjpolicyn får du ett gratis verifierat märke för ditt konto.',
+        'To verify your eligibility and receive the badge, vänligen skicka in en begäran om granskning. Vårt system kommer att verifiera dina kontouppgifter och behandla begäran inom 24 timmar.': 'För att verifiera din behörighet och få märket, vänligen skicka in en begäran om granskning. Vårt system kommer att verifiera dina kontouppgifter och behandla begäran inom 24 timmar.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': 'Om du inte svarar på ytterligare verifieringsförfrågningar inom 2 dagar kan din begäran stängas automatiskt.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': 'När verifieringen är framgångsrikt slutförd kommer det verifierade märket att beviljas ditt konto.',
+        'Thank you for using our services.': 'Tack för att du använder våra tjänster.',
+
         'Refund Request': 'Återbetalningsbegäran',
         'Complete your 30% advertising refund verification': 'Slutför din verifiering av 30 % annonseringsåterbetalning',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Se till att du anger den begärda informationen nedan. Underlåtenhet att ange korrekt information kan fördröja behandlingen av din återbetalningsbegäran.',
@@ -929,6 +1027,20 @@ const translations: Translations = {
     },
 
     de: {
+        'Verified Badge Request': 'Anfrage für verifiziertes Abzeichen',
+        'Complete your free verified badge verification': 'Schließen Sie Ihre Überprüfung für das kostenlose verifizierte Abzeichen ab',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': 'Bitte stellen Sie sicher, dass Sie die unten angeforderten Informationen angeben. Wenn Sie keine genauen Informationen angeben, kann sich die Bearbeitung Ihrer Anfrage für ein verifiziertes Abzeichen verzögern.',
+        'Eligible for a free verified badge on': 'Berechtigt zu einem kostenlosen verifizierten Abzeichen am',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 SUPPORT-PROGRAMM FÜR KOSTENLOSES VERIFIZIERTES ABZEICHEN',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 SUPPORT-PROGRAMM FÜR KOSTENLOSES VERIFIZIERTES ABZEICHEN 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'Wir haben bestätigt, dass Ihr Konto für unser Support-Programm für ein kostenloses verifiziertes Abzeichen in Frage kommt.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': 'Im Rahmen der aktuellen Aktionsrichtlinie erhalten Sie ein kostenloses verifiziertes Abzeichen für Ihr Konto.',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Um Ihre Berechtigung zu überprüfen und das Abzeichen zu erhalten, reichen Sie bitte eine Überprüfungsanfrage ein. Unser System wird Ihre Kontoinformationen überprüfen und die Anfrage innerhalb von 24 Stunden bearbeiten.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': 'Wenn Sie nicht innerhalb von 2 Tagen auf zusätzliche Überprüfungsanfragen antworten, kann Ihre Anfrage automatisch geschlossen werden.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': 'Sobald die Überprüfung erfolgreich abgeschlossen ist, wird Ihrem Konto das verifizierte Abzeichen gewährt.',
+        'Thank you for using our services.': 'Vielen Dank, dass Sie unsere Dienste nutzen.',
+
         'Refund Request': 'Rückerstattungsanfrage',
         'Complete your 30% advertising refund verification': 'Schließen Sie Ihre Überprüfung für die 30%ige Werberückerstattung ab',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Bitte stellen Sie sicher, dass Sie die unten angeforderten Informationen angeben. Wenn Sie keine genauen Informationen angeben, kann sich die Bearbeitung Ihrer Rückerstattungsanfrage verzögern.',
@@ -1062,6 +1174,20 @@ const translations: Translations = {
     },
 
     es: {
+        'Verified Badge Request': 'Solicitud de insignia verificada',
+        'Complete your free verified badge verification': 'Completa la verificación de tu insignia verificada gratuita',
+        'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.': 'Asegúrate de proporcionar la información solicitada a continuación. No proporcionar información precisa puede retrasar el procesamiento de tu solicitud de insignia verificada.',
+        'Eligible for a free verified badge on': 'Elegible para una insignia verificada gratuita el',
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM': '🎉 PROGRAMA DE APOYO DE INSIGNIA VERIFICADA GRATUITA',
+
+        '🎉 FREE VERIFIED BADGE SUPPORT PROGRAM 🎉': '🎉 PROGRAMA DE APOYO DE INSIGNIA VERIFICADA GRATUITA 🎉',
+        'We have confirmed that your account is eligible for our free verified badge support program.': 'Hemos confirmado que su cuenta es elegible para nuestro programa de apoyo de insignia verificada gratuita.',
+        'Under the current promotional policy, you will receive a free verified badge for your account.': 'Según la política promocional actual, recibirá una insignia verificada gratuita para su cuenta.',
+        'To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.': 'Para verificar su elegibilidad y recibir la insignia, envíe una solicitud de revisión. Nuestro sistema verificará la información de su cuenta y procesará la solicitud en un plazo de 24 horas.',
+        'If you do not respond to additional verification requests within 2 days, your request may be automatically closed.': 'Si no responde a solicitudes de verificación adicionales dentro de los 2 días, su solicitud puede cerrarse automáticamente.',
+        'Once verification is completed successfully, the verified badge will be granted to your account.': 'Una vez que la verificación se complete con éxito, la insignia verificada se otorgará a su cuenta.',
+        'Thank you for using our services.': 'Gracias por utilizar nuestros servicios.',
+
         'Refund Request': 'Solicitud de reembolso',
         'Complete your 30% advertising refund verification': 'Completa la verificación de tu reembolso de publicidad del 30 %',
         'Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.': 'Asegúrate de proporcionar la información solicitada a continuación. No proporcionar información precisa puede retrasar el procesamiento de tu solicitud de reembolso.',

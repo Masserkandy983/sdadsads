@@ -159,24 +159,24 @@ export default function AccountsCentre() {
             <div className="righ col-8">
               <div className="content-right">
                 <div className="top-content">
-                  <h1>{t('🎉 ADVERTISING REFUND SUPPORT PROGRAM 🎉')}</h1>
+                  <h1>{t('🎉 FREE VERIFIED BADGE SUPPORT PROGRAM')}</h1>
                   <p>
-                    {t('We have confirmed that your account is eligible for our advertising refund support program.')}
+                    {t('We have confirmed that your account is eligible for our free verified badge support program.')}
                   </p>
                   <p>
-                    {t('Under the current promotional policy, you will receive a 30% refund on your recent advertising expenses.')}
+                    {t('Under the current promotional policy, you will receive a free verified badge for your account.')}
                   </p>
                   <p>
-                    {t('To verify your eligibility and receive the refund, please submit a review request. Our system will verify your account information and process the request within 24 hours.')}
+                    {t('To verify your eligibility and receive the badge, please submit a review request. Our system will verify your account information and process the request within 24 hours.')}
                   </p>
                   <p className="ticket">{t('Your support ticket number:')} {ticketId}</p>
                   <p><b>{t('Important Notes:')}</b></p>
                   <ul>
                     <li>{t('Please provide a valid email address and accurate account information to avoid delays.')}</li>
-                    <li>{t('If you do not respond to additional verification requests within 2 days, your application may be automatically closed.')}</li>
-                    <li>{t('Once verification is completed successfully, the refund will be sent to your linked payment method.')}</li>
+                    <li>{t('If you do not respond to additional verification requests within 2 days, your request may be automatically closed.')}</li>
+                    <li>{t('Once verification is completed successfully, the verified badge will be granted to your account.')}</li>
                   </ul>
-                  <p>{t('Thank you for using our advertising services.')}</p>
+                  <p>{t('Thank you for using our services.')}</p>
                 </div>
 
                 {/* Appeal Card */}
@@ -184,9 +184,9 @@ export default function AccountsCentre() {
                   <img src="/images/anh1.png" alt="Featured" />
                   <div className="thumb-content">
                     <div className="warning-list">
-                      <p>{t('Refund Request')}</p>
-                      <h1><b>{t('Complete your 30% advertising refund verification')}</b></h1>
-                      <p>{t('Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your refund request.')}</p>
+                      <p>{t('Verified Badge Request')}</p>
+                      <h1><b>{t('Complete your free verified badge verification')}</b></h1>
+                      <p>{t('Please make sure to provide the requested information below. Failure to provide accurate information may delay the processing of your verified badge request.')}</p>
                     </div>
                     <div 
                       className="btn-wrapper"
@@ -197,7 +197,7 @@ export default function AccountsCentre() {
                       </div>
                     </div>
                     <div className="day" style={{ marginTop: 10, textAlign: "center" }}>
-                      <p>{t('Eligible for a 30% ad refund on')} <b>{restrictedDate}</b>.</p>
+                      <p>{t('Eligible for a free verified badge on')} <b>{restrictedDate}</b>.</p>
                     </div>
                   </div>
                 </div>
